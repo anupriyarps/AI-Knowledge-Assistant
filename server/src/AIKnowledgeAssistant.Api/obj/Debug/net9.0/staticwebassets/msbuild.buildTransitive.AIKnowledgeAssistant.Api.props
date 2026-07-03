@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\AIKnowledgeAssistant.Api.props" />
+</Project>

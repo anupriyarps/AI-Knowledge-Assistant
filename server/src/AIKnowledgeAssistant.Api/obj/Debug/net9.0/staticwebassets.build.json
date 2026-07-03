@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "seEL1DCvB5hgMBDtD9k8bom99z5Zn4Mjhfl/lcbmb+I=",
+  "Source": "AIKnowledgeAssistant.Api",
+  "BasePath": "_content/AIKnowledgeAssistant.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
